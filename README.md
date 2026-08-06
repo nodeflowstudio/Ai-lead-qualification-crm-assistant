@@ -1,3 +1,6 @@
+
+<img width="1671" height="628" alt="image" src="https://github.com/user-attachments/assets/5b3aec58-1d59-4e16-a7ef-9ec142ab84c1" />
+
 # AI Lead Qualification & CRM Assistant
 
 An AI-powered n8n workflow that automatically researches companies, qualifies leads, generates personalized outreach, sends Telegram alerts for high-priority prospects, and saves every lead to Google Sheets.
